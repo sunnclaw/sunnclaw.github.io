@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://dazaiosamu.me
+Sitemap: https://dazaiosamu.me/sitemap.xml
